@@ -22,7 +22,7 @@ An agent is a role with a short brief, a few tools and a model: a Filer that onl
 - **Yellow**: idle, but the thread still has open work (the agent asked you something or left a step).
 - **Green**: ready to close.
 
-A row's second line shows its tag and folder; a third line shows the next follow-up with a clock, and a hammer line shows what the agent says it is doing on the board.
+A row's second line shows its tag and folder, and on the right how much of the conversation the agent is holding (its context, in thousands of tokens, such as **142k**). Inside a git repo, a branch line says where the chat works and what is not yet saved: **main** or **worktree**, then how many files are **changed** and **staged**, how many commits are **committed** but not pushed (or, on its own branch, not merged), and **pushed** or **merged** once nothing is left. Chats in the same main folder share one line, since they share the folder. A clock line shows the next follow-up, and a hammer line shows what the agent says it is doing on the board.
 
 ## Inside a chat
 
