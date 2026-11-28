@@ -28,6 +28,7 @@ Every paired machine, with its live route ("Relay · end-to-end" or "Direct · a
 ## Chats
 
 - **Default auto mode**: new chats start in Auto instead of Ask.
+- **Summary only**: each reply shows only its *Summary* and *Left* lines; tap **Show more** for the rest. A reply without those lines shows in full. It changes what you see, not what the agent writes. Set on each device.
 - **Kept loaded** (HomeADE only): how many chats stay mounted behind the open one.
 
 ## Follow-ups
