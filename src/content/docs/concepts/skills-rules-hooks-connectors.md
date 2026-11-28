@@ -23,7 +23,9 @@ A **hook** is a script the agent runs at a set moment, such as before a tool run
 
 A **connector** is an outside service an agent can call: your mail, a calendar, a payment account, a documentation site. The Connectors screen shows how many are connected and how many are failing, per machine, with the failing ones first and the reason. A connector that **needs authentication** reads in red with the way in beside it: a claude.ai connector opens the claude.ai connectors page, any other opens a sign-in in a browser on that Mac.
 
-Add a connector from the built-in directory (Anthropic's public list) with one tap, or paste an address. Grok's connectors switch on and off from the same screen. A machine can be locked so connectors cannot be added from the apps.
+Add a connector from the built-in directory (Anthropic's public list) with one tap, or paste an address. It goes to Grok on that machine, or to Claude or Codex when Grok is not there. Grok's connectors switch on and off from the same screen. A machine can be locked so connectors cannot be added from the apps.
+
+**Google (all models)** gives every agent on the machine your Gmail and Google Calendar, read-only: Claude, Codex, Grok and Gemini alike, so a machine with only Codex gets them too. It uses the Google sign-in you already made on your phone (Settings → Google). Agents can list unread mail, search it, read a message and list calendar events; they cannot send, delete or change anything, and reading a message does not mark it read. The row under **Every model** shows which agents have it, with a check for each one. Tap **Re-register** if an agent is missing. If the sign-in expires, the agent says so and tells you to sign in again on your phone.
 
 Sites that an agent drives through a browser (no API, just a signed-in page) show in their own **Browser connections** group, read from a note in your vault, with what the agent can do there and when it last did.
 
