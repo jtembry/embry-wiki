@@ -3,7 +3,7 @@ title: Ingest
 description: File a scan, a note, a shared file or a recording under the right project with one swipe. The plan is shown before anything moves.
 ---
 
-Ingest is the inbox of your notes, the folder named `0 Ingest` in the vault. Every row is one item waiting to be filed. The badge on the tile counts them.
+Ingest is the inbox of your notes, the folder named `Ingest` in the vault. Every row is one item waiting to be filed. The badge on the tile counts them.
 
 ## Filing an item
 
