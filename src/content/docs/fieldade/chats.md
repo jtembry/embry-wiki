@@ -19,10 +19,10 @@ An agent is a role with a short brief, a few tools and a model: a Filer that onl
 
 - **Red**: waiting for you to allow or deny something.
 - **Pulsing …**: working.
-- **Yellow**: idle, but the thread still has open work (the agent asked you something or left a step).
+- **Yellow**: something is left. The card says what. A ⚠ line names work the chat edited that is **not committed**, **not pushed** or **not shipped** (not in the latest build), with the repo. An italic **Left:** line repeats what the agent's last reply says is still to do. Every reply ends with a one-line *Summary* and a *Left* line, and *Left: nothing.* turns the dot green.
 - **Green**: ready to close.
 
-A row's second line shows its tag and folder, and on the right how much of the conversation the agent is holding (its context, in thousands of tokens, such as **142k**). Inside a git repo, a branch line says where the chat works and what is not yet saved: **main** or **worktree**, then how many files are **changed** and **staged**, how many commits are **committed** but not pushed (or, on its own branch, not merged), and **pushed** or **merged** once nothing is left. Chats in the same main folder share one line, since they share the folder. A clock line shows the next follow-up, and a hammer line shows what the agent says it is doing on the board.
+A row's second line shows its tag and folder, and on the right how much of the conversation the agent is holding (its context, in thousands of tokens, such as **142k**). A clock line shows the next follow-up, and a hammer line shows what the agent says it is doing on the board.
 
 ## Inside a chat
 
