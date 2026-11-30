@@ -8,7 +8,7 @@ The **Sessions** section lists this machine's chats. The open chat sits to the r
 ## The list
 
 - **+ New chat** with a model menu and, for Claude, an **Agent** menu: a task-specific role with its own brief, a few tools and a model (Filer, Writer, Researcher, Shipper to start), or **No agent** for the full assistant. The pick stays for the chat's life. Picking an agent switches the model menu to the agent's own model; change it after if you want another. **Harness › Agents** is the full list: each agent's tools, the model it runs on (with its price and a benchmark score), your runs with it, and **+ Make an agent**. Click a row to open its page. A chat row shows its dot (red waiting, pulsing working, yellow open, green done), title, time, model, tag, Auto when on, and the hammer line of what its agent says it is doing ([the board](/embry-wiki/concepts/working-in-parallel/#the-board)).
-- A **title filter** over chats and shells. **⋯** or right-click on a row: Rename, Name it from the chat, Tag (Projects, Areas, No tag, New project or area), Close, Delete.
+- A **title filter** over chats and shells. **⋯** or right-click on a row: Rename, Name it from the chat, Tag (tick up to three Projects or Areas and Save; No tag; New project or area), Close, Delete.
 - **All sessions on this machine** below the pinned rows: every other Claude, Grok and Codex session, grouped by folder, with closed-with tags. Click one to adopt it onto the list and open it; ⋯ → Delete from this machine erases it.
 - **> Terminal** opens a shell on this machine, listed above the chats, in a real terminal pane.
 

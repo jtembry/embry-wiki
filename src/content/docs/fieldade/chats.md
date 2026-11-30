@@ -22,7 +22,7 @@ An agent is a role with a short brief, a few tools and a model: a Filer that onl
 - **Yellow**: something is left. The card says what. A ⚠ line names work the chat edited that is **not committed**, **not pushed** or **not shipped** (not in the latest build), with the repo. An italic **Left:** line repeats what the agent's last reply says is still to do. Every reply ends with a one-line *Summary* and a *Left* line, and *Left: nothing.* turns the dot green.
 - **Green**: ready to close.
 
-A row's second line shows its tag and folder, and on the right how much of the conversation the agent is holding (its context, in thousands of tokens, such as **142k**). A clock line shows the next follow-up, and a hammer line shows what the agent says it is doing on the board.
+A row's second line shows its tags and folder, and on the right how much of the conversation the agent is holding (its context, in thousands of tokens, such as **142k**). A clock line shows the next follow-up, and a hammer line shows what the agent says it is doing on the board.
 
 ## Inside a chat
 
@@ -43,9 +43,11 @@ A row's second line shows its tag and folder, and on the right how much of the c
 
 A chat opens from its cache at once, then re-reads the transcript on the machine, with an **Earlier…** row to page back. The title filter at the top of the list searches chats, shells and every other session on the machine, including closed ones. Chips under it filter by tag.
 
+Swipe right on a row and tap **Tag** to file the chat under up to three Projects or Areas. Tap a name to tick or untick it, then tap **Done**. The first one you tick is the main one. **No tag** clears them all, and **New project** or **New area** makes one and ticks it. A tag the app guessed for you shows a question mark until you tap it. A chat shows under a tag chip if that tag is any one of its three.
+
 ## Closing and deleting
 
-Swipe left on a row: **Close** takes it off the list (the transcript stays; a tagged chat logs a one-line summary under its project), **Delete** erases the transcript after a confirm. A branch chat warns first if commits or files would be left behind.
+Swipe left on a row: **Close** takes it off the list (the transcript stays; a tagged chat logs a one-line summary under each of its Projects and Areas), **Delete** erases the transcript after a confirm. A branch chat warns first if commits or files would be left behind.
 
 ## Terminals
 
