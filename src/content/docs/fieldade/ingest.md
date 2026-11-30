@@ -22,7 +22,7 @@ A to-do or a discard is done in about a second with no model. A note, concept or
 
 ## Scans
 
-A scanned document shows up with a proposed folder and name. **File** opens that name for editing and files the PDF into your Documents under it. **View scan** shows the pages in the app. A scan that holds a Social Security number, a card or bank account number, a passport or ID number is flagged **private** before its text enters the vault: File puts the PDF in a fenced private folder with no model involved, and **Index anyway** sends it back to the normal path. Every scan's File sheet has **File private** too.
+A scanned document shows up with a proposed folder and name. **Triage** opens that name for editing, files the PDF into your Documents under it, adds the scan's dates and facts to your notes, and puts any appointments on your calendar, with an alert a day before and two hours before. **View scan** shows the pages in the app. A scan that holds a Social Security number, a card or bank account number, a passport or ID number is flagged **private** before its text enters the vault: **File private** puts the PDF in a fenced private folder with no model involved, and **Index anyway** sends it back to the normal path. Every scan's Triage sheet has **File private** too.
 
 A scanned **business card** adds a **Contact** action that opens the iPhone's New Contact card filled in. Nothing is saved until you tap Done.
 
