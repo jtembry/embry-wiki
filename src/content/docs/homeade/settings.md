@@ -9,7 +9,15 @@ The notes folder on this machine, with **Change folder…** (a picker that start
 
 ## Google
 
-What this machine got from the phone's Google sign-in, in one line: **Google: you@gmail.com · Calendar ✓ · Gmail ✓** when it reads and sends Gmail with the sign-in, or **not signed in · Gmail uses an app password**. The page can't run Google's sign-in itself, so it says **Sign in on your phone** (FieldADE → Settings → Google) and picks the sign-in up by itself. **Stop using Google sign-in here** forgets it on this machine and goes back to the app password. A sign-in Google ended reads **Google sign-in expired. Sign in again on your phone.**
+One line says what this machine reads with Google: **Google: you@gmail.com · Calendar ✓ · Gmail ✓**. Under it is one button, named for the next step:
+
+- **Sign in with Google** opens Google's page in this computer's browser. Pick the account, tick Calendar and Gmail, and the browser says **Signed in to HomeADE**. Close that tab; the line updates by itself. If no Gmail inbox was set up yet, HomeADE adds one for that address, with no app password.
+- **Sign in again** shows when Google ended the sign-in (**Google sign-in expired. Sign in again**) or when Calendar or Gmail was left unticked.
+- **Sign out** forgets the sign-in on this machine and tells Google to end it.
+
+The same line and button sit at the top of **Connectors**, under **Google**. Each computer signs in for itself: the button only opens a browser on the machine that runs HomeADE. A machine that already reads the same Gmail as your phone can also get the phone's sign-in (FieldADE → Settings → Google).
+
+If the button says Sign in with Google is not set up yet, this copy of HomeADE has no Google sign-in client. Update HomeADE when a new version is out.
 
 ## Inboxes
 
