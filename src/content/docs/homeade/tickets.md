@@ -31,9 +31,13 @@ A chat started from a ticket shows the ticket's key and the column it is in on t
 
 Filter the queue by project, sprint, fix version, status, and **mine**. The filters are per machine and stay where you set them.
 
-## Showing and hiding boards
+## Choosing boards
 
-Open the **Project** filter and choose **Show or hide boards…**. Turn off a board you don't work on. Its tickets leave the list, and the board leaves the Project menu. The filter then reads **Project · 2 hidden** (or however many you hid). Turn a board back on the same way. **Clear** resets the filters but keeps your hidden boards. Picking one board from the Project menu shows only that board.
+Open the **Project** filter and choose **Choose boards…**. Turn on the boards you want to see; tickets from every other board leave the list. The list offers the boards your tickets are on, and you can add any other board by its key (for example, VR). With none turned on, every board shows. The filter then reads **Boards: VR** (or how many you chose). **Clear** resets the other filters but keeps your boards.
+
+## Statuses
+
+The queue shows In Progress, Ready for Grooming and Ready for Dev unless the machine sets its own list. Use **Status** to pick others; you can type a status name the list lacks.
 
 ## Related
 
