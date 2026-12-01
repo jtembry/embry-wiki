@@ -45,7 +45,7 @@ Open the **Project** filter and choose **Choose boards…**. Turn on the boards 
 
 ## Swim lanes
 
-Tap **Swim lanes** and turn on the board columns you want to see: Ready for Grooming, Ready for Dev, In Progress, Ready for Testing, Testing, PO Sign Off, Merge to Stable, ART and Pending Release. You can type a column name the list lacks. With none on, the queue shows In Progress, Ready for Grooming and Ready for Dev.
+Tap **Swim lanes** and turn on the board columns you want to see: Ready for Grooming, Ready for Dev, In Progress, Ready for Testing, Testing, PO Sign Off, Merge to Stable, ART and Pending Release. You can type a column name the list lacks. With none on, the queue shows Ready for Grooming, Ready for Dev and In Progress. Each lane is a board column, and FieldADE asks Jira for the statuses that column holds; for example, PO Sign Off shows tickets in BU Approval. The list is grouped by lane, not by status.
 
 ## Related
 
