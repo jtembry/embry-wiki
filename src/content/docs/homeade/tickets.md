@@ -33,7 +33,9 @@ A chat started from a ticket shows the ticket's key and the column it is in on t
 
 ## Filters
 
-Two filters sit above the queue: **Project** and **Swim lanes**. Both are kept per machine.
+Three filters sit above the queue: **Project**, **Swim lanes** and **Developer**. All are kept per machine.
+
+**Developer** shows your own tickets (Me), everyone's (Everyone), or one person's. The list of names fills in once Everyone has loaded.
 
 ## Choosing boards
 
