@@ -33,15 +33,15 @@ A chat started from a ticket shows the ticket's key and the column it is in on t
 
 ## Filters
 
-Filter the queue by project, sprint, fix version, status, and **mine**. The filters are per machine and stay where you set them.
+Two filters sit above the queue: **Project** and **Swim lanes**. Both are kept per machine.
 
 ## Choosing boards
 
-Open the **Project** filter and choose **Choose boards…**. Turn on the boards you want to see; tickets from every other board leave the list. The list offers the boards your tickets are on, and you can add any other board by its key (for example, VR). With none turned on, every board shows. The filter then reads **Boards: VR** (or how many you chose). **Clear** resets the other filters but keeps your boards.
+Open the **Project** filter and choose **Choose boards…**. Turn on the boards you want to see; tickets from every other board leave the list. The list offers the boards your tickets are on, and you can add any other board by its key (for example, VR). With none turned on, every board shows. The filter then reads **Boards: VR** (or how many you chose).
 
-## Statuses
+## Swim lanes
 
-The queue shows In Progress, Ready for Grooming and Ready for Dev unless the machine sets its own list. Use **Status** to pick others; you can type a status name the list lacks.
+Tap **Swim lanes** and turn on the board columns you want to see: Ready for Grooming, Ready for Dev, In Progress, Ready for Testing, Testing, PO Sign Off, Merge to Stable, ART and Pending Release. You can type a column name the list lacks. With none on, the queue shows In Progress, Ready for Grooming and Ready for Dev.
 
 ## Related
 
