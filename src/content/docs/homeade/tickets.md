@@ -3,7 +3,11 @@ title: Tickets
 description: Start a chat from a Jira ticket in the folder you choose. The ticket, the branch and the notes stay attached to that chat.
 ---
 
-When a machine is connected to a ticket queue, a **Tickets** section lists that machine's queue, grouped by status, with a refresh button. The phone shows one block per machine; HomeADE shows the machine it is on and any peer.
+When a machine is connected to a ticket queue, a **Tickets** section lists that machine's queue, grouped by status, with a refresh button.
+
+## Switching machines
+
+With more than one machine paired, a row of machine names sits at the top of Tickets. Each name says **Jira** or **no Jira**. Tap a name to see that machine's queue; a ticket you start opens its chat on that machine. The phone and HomeADE remember your pick. Until you pick one, Tickets opens on a machine that has Jira.
 
 ## Connecting a queue
 
