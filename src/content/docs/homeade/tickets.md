@@ -27,6 +27,10 @@ A chat started from a ticket shows the ticket's key and the column it is in on t
 
 Filter the queue by project, sprint, fix version, status, and **mine**. The filters are per machine and stay where you set them.
 
+## Showing and hiding boards
+
+Open the **Project** filter and choose **Show or hide boards…**. Turn off a board you don't work on. Its tickets leave the list, and the board leaves the Project menu. The filter then reads **Project · 2 hidden** (or however many you hid). Turn a board back on the same way. **Clear** resets the filters but keeps your hidden boards. Picking one board from the Project menu shows only that board.
+
 ## Related
 
 - [Agents in HomeADE](/embry-wiki/homeade/agents/)
