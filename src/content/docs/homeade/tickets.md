@@ -19,6 +19,10 @@ Tap a ticket (or **Start a chat**). A folder picker opens on that machine; pick 
 
 **Open in Jira** opens the ticket's page.
 
+## Back to a ticket's chat
+
+A ticket you have already started shows its chat under the ticket's name. Tap the ticket to open that chat instead of starting a new one. To start another chat on the same ticket, press and hold the ticket on the phone and choose **New chat**, or click **New chat** in HomeADE.
+
 ## Epics become Projects
 
 Each ticket row shows its Jira Epic, when it has one, beside its status. Start a chat on a ticket and its Epic is added to your vault's Projects (made the first time, reused after), and the chat is labelled with that Project. A Project you already made with the same name is used as it is. Rename the Project later and new chats on that Epic still find it. A ticket with no Epic starts its chat with no label, as before.
