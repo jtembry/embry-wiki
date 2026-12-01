@@ -33,9 +33,11 @@ A chat started from a ticket shows the ticket's key and the column it is in on t
 
 ## Filters
 
-Three filters sit above the queue: **Project**, **Swim lanes** and **Developer**. All are kept per machine.
+Four filters sit above the queue: **Project**, **Swim lanes**, **Developer** and **Fix version**. All are kept per machine.
 
 **Developer** shows your own tickets (Me), everyone's (Everyone), or one person's. The list of names fills in once Everyone has loaded.
+
+**Fix version** lists only versions whose names start with a year, such as 2026.1, newest first. Type any version to add it. Pick several to see tickets in any of them; with none picked, every version shows.
 
 ## Choosing boards
 
