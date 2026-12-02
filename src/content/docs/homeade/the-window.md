@@ -52,6 +52,7 @@ Three actions run the window with one hand: **Previous chat** (Ctrl+Shift+←), 
 - **All three keys together** opens the **New chat** picker. It lists **No agent** on each model, then each agent with the model it runs on. The highlight starts on the model or agent picked above the chat list. Previous chat and Next chat move the highlight; double-tap Talk (or press Enter, or click a row) to start the chat; press Talk + Previous chat (or Esc) to cancel. The **+ New chat** button still starts a chat at once.
 - **All three twice** = close the open chat. To confirm, double-tap Talk or press Enter; to keep the chat, press Talk + Previous chat, Talk + Next chat, or Esc.
 - Settings → Shortcuts can give Previous chat and Next chat a double-tap too. A key with a double-tap waits a moment before its single press acts; **None** (the default for both) acts at once.
+- Every other action can have a key of its own too: **Close the chat**, **Clear the box**, **Esc**, **Reload HomeADE**, **Send** and **New chat**. They start with no key. Click the row, then press the keys you want. One press acts at once; the key combinations above still work.
 
 ### Whisper or system dictation
 
