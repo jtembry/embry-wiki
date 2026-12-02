@@ -26,7 +26,7 @@ Today opens from a cached copy at once, then refreshes over a live connection. A
 
 ## Projects and Areas
 
-Each is a card with the roll-up's phase, the next action, this week's chat time, or "quiet Nd". The top of each list is one open to-do per project or area. Tap a card to open the note in the app's reader (nested lists, callouts, checkboxes you can tick, links that push the next note), with Open in Obsidian at the bottom. An opened card also lists its open chats and its recent closed ones, and has **Rename** and **Archive** (confirm first). **New project** and **New area** are on the chat tag sheet.
+Each is a card with the roll-up's phase, the next action, this week's chat time, or "quiet Nd". The top of each list is one open to-do per project or area. Tap a card to open the note in the app's reader (nested lists, callouts, checkboxes you can tick, links that push the next note), with Open in Obsidian at the bottom. An opened card also lists its open chats and its recent closed ones, and has **Rename** and **Archive** (confirm first). A project with a board shows it above its chats: each lane that holds a card, with the done lane folded behind its count. Tap a card a chat is already working to open that chat; tap the play button on a card that has not started yet to start a chat on it, tagged with the project. On the web, the card's **Board** button shows the same board with **Start**, **Open chat** and **Note** on each card. **New project** and **New area** are on the chat tag sheet.
 
 ## Calendar
 
