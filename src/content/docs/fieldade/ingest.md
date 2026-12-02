@@ -16,6 +16,7 @@ A to-do or a discard is done in about a second with no model. A note, concept or
 ## Other actions on a row
 
 - **AI** (right swipe, or Send to AI in the long-press menu): opens a chat named after the note with the whole note in front of the agent, and asks "What is this, and what should we do with it?". Nothing is filed until you say so.
+- **Send to AI later…** (long-press menu): pick a time (in an hour, tonight at 8 PM, tomorrow at 8 AM, or your own). The chat is made now, and the note is sent to it at that time, like a follow-up.
 - **Delete**: trash, with a five-second Undo.
 - **Done** on a reminder capture completes the linked Apple Reminder and trashes the note.
 - **Dream** on a memory-review note opens a sheet of proposals to tick, then applies the ticked ones in a chat.
