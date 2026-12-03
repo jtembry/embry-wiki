@@ -53,6 +53,7 @@ Three actions run the window with one hand: **Previous chat** (Ctrl+Shift+←), 
 - **All three twice** = close the open chat. To confirm, double-tap Talk or press Enter; to keep the chat, press Talk + Previous chat, Talk + Next chat, or Esc.
 - Settings → Shortcuts can give Previous chat and Next chat a double-tap too. A key with a double-tap waits a moment before its single press acts; **None** (the default for both) acts at once.
 - Every other action can have a key of its own too: **Close the chat**, **Clear the box**, **Esc**, **Reload HomeADE**, **Send** and **New chat**. They start with no key. Click the row, then press the keys you want. One press acts at once; the key combinations above still work.
+- **Two keys as one shortcut:** any row except Talk can take two keys pressed together, for example two macro buttons that each send their own key. Click the row, then press both. The row shows them as `⌃⌥1 & ⌃⌥2`. Either key alone keeps doing what it did before.
 
 ### Whisper or system dictation
 
