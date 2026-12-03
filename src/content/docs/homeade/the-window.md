@@ -8,7 +8,7 @@ The window is a sidebar of sections on the left and the open section beside it. 
 ## Sidebar
 
 - **Search** at the top (⌘K or Ctrl-K) finds projects, areas and chats by name, with every other note folded under Other notes and an **Ask Claude about "…"** button that opens a chat with the matching notes in front of it.
-- Sections: Today, Sessions, Email, Messages, Calendar, Ingest, Outbox, Projects, Areas, Tickets (when a machine has a queue), Harness, Settings. Drag a row to reorder it, right-click to hide it; Settings → Sidebar does the same with buttons. Today and Settings never hide. Saved agents are the Agents tab under Harness, not a row of their own.
+- Sections: Today, Sessions, Email, Messages, Calendar, Ingest, Outbox, Projects, Areas, Tickets (when a machine has a queue), Harness, Settings. Drag a row to reorder it, right-click to hide it; Settings → Sidebar does the same with buttons. Today and Settings never hide. Saved agents are under Harness (open the Claude card, then Agents), not a row of their own.
 - The foot shows Claude, Grok and OpenAI Codex limits as meters, the live dot, Look and Sign out, and the version. Hover over the meters for each window's reset time; click them to check again.
 - When other machines are paired as peers, an **on \<name\>** menu switches the whole window to show that machine.
 
@@ -22,7 +22,7 @@ The window is a sidebar of sections on the left and the open section beside it. 
 
 **Sessions** is covered on [its own page](/embry-wiki/homeade/agents/).
 
-**Harness** has tabs for Connectors, Skills, Agents, Hooks, Rules, Scheduled and Commands. The Agents tab lists the saved roles, and a click opens one so you can change its description, model and tools. **Re-check** refreshes. See [Skills, rules, hooks, connectors](/embry-wiki/concepts/skills-rules-hooks-connectors/).
+**Harness** is one screen per machine, in three parts. **Services** lists the mail, messages and connectors the machine can reach, with the ones that need a sign-in first; **+ Connect a service** adds one. **Programs** has a card each for Claude, Codex and Grok: signed in or not, and how much of its limit is left. A program that is missing shows Install; one that is signed out shows Sign in. **Jobs** lists the scheduled runs and opens Compare models for that machine. Click a line to open its page, and **‹ Harness** to come back. A program card opens to Models, Skills and Agents, then Hooks, Rules and Commands under Advanced. The Agents tab lists the saved roles, and a click opens one so you can change its description, model and tools. The phone has the same screen. See [Skills, rules, hooks, connectors](/embry-wiki/concepts/skills-rules-hooks-connectors/).
 
 **Settings** is covered on [its own page](/embry-wiki/homeade/settings/).
 
