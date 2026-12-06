@@ -22,7 +22,7 @@ An agent is a role with a short brief, a few tools and a model: a Filer that onl
 - **Yellow**: something is left. The card says what. A ⚠ line names work the chat edited that is **not committed**, **not pushed** or **not shipped** (not in the latest build), with the repo. An italic **Left:** line repeats what the agent's last reply says is still to do. Every reply ends with a one-line *Summary* and a *Left* line, and *Left: nothing.* turns the dot green.
 - **Green**: ready to close.
 
-A row's second line shows its tags and folder, and on the right how much of the conversation the agent is holding (its context, in thousands of tokens, such as **142k**). A clock line shows the next follow-up, and a hammer line shows what the agent says it is doing on the board.
+A row's second line shows its tags and folder, and on the right how much of the conversation the agent is holding (its context, in thousands of tokens, such as **142k**). A clock line shows the next follow-up, and a hammer line shows what the agent says it is doing on the board. A chat with a card on its project's board shows the card's ticket ID, its lane and, once the work has landed, its release number, such as **FA-142 · Pending Release · 0.5.27**. A landed card shows the release it will go out in, and a shipped one the release it went out in. A chat started on a Jira ticket shows the ticket's key, column and fix version. To give any other card a release number, add a `release` property to its note.
 
 ## Inside a chat
 
