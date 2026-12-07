@@ -51,7 +51,7 @@ Below the compare table, **Roles** shows which model the overnight router would 
 
 Shown only on the Mac that builds FieldADE. **Auto-kaizen** on: the night swarm works all day, not only at night. It finds one small fix, builds and reviews it on its own branch, and lists it on Ready for Release. It then waits until you release or discard that build before it starts the next. There is no daily limit. Nothing ships until you release it.
 
-**Night-swarm mode** brings back the old rule: several fixes at once, up to 12 a day, without waiting for you. Turn Auto-kaizen off and the swarm runs at night only.
+**Night-swarm mode** works from midnight to 6:00 only: several fixes at once, up to 12 a night, without waiting for you. It stops after it has used a quarter of the week's Claude allowance, or when the 5-hour window runs out. Turn Auto-kaizen off and the night run keeps the same rules.
 
 ## Sidebar
 
