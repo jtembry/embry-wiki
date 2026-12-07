@@ -47,6 +47,12 @@ Every model you used on this machine in the last 30 days: replies, the share tha
 
 Below the compare table, **Roles** shows which model the overnight router would give each role right now (planner, coder, reviewer, writer, tester, finder) and why, then the record so far: tasks, merged, reverted, win rate, median time, and tokens and an estimated cost per merged task. Until the swarm has run, the picks come from the starting table.
 
+## Auto-kaizen
+
+Shown only on the Mac that builds FieldADE. **Auto-kaizen** on: the night swarm works all day, not only at night. It finds one small fix, builds and reviews it on its own branch, and lists it on Ready for Release. It then waits until you release or discard that build before it starts the next. There is no daily limit. Nothing ships until you release it.
+
+**Night-swarm mode** brings back the old rule: several fixes at once, up to 12 a day, without waiting for you. Turn Auto-kaizen off and the swarm runs at night only.
+
 ## Sidebar
 
 Order and hide the sidebar rows. Per browser; the Mac classic window and the phone keep their own order.
