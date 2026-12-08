@@ -55,6 +55,16 @@ Shown only on the Mac that builds FieldADE. **Auto-kaizen** on: the night swarm 
 
 **Professional** or **DOS**. Also the link browser (Edge or Safari) and a few per-device toggles.
 
+## Shortcuts and the macro pad
+
+**Settings → Shortcuts** sets up a three-button macro pad, or any keyboard, plugged into the phone.
+
+- **Pad keys:** the key each button sends. The defaults are **Left = F22**, **Center = Control twice** and **Right = F24**. To change one, tap it, then press that button on the pad. F22, F23 and F24 always work as Left, Center and Right too.
+- **What each press does:** every press made from the three buttons, each with its own action: Left, Center and Right, each of them twice, Center + Left, Center + Right, Left + Right, and all three. The defaults are Center = mic on or off, Center twice = Send, Center + Left = scroll up, Center + Right = scroll down, Left + Right = Refresh and all three = New chat. All three twice closes the chat.
+- **Control twice** is also the iPhone's dictation key, so a center button that sends it still starts dictation in other apps. In FieldADE, one Control-Control click counts as one press of the center button.
+- A scroll moves one step per press and keeps going while a button is held. **Scroll speed** sets how fast.
+- **Other keyboard shortcuts** gives actions keys of their own on a regular keyboard: up to three keys pressed together, or Control twice.
+
 ## Phone only
 
 **Settings → Phone alone → Phone only** makes the app act as if no machine were paired: Today reads the phone's folder, chats run on the phone with your Anthropic API key, and the share sheet writes to the phone. The paired machines stay saved. Pairing a machine turns it off.
