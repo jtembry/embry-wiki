@@ -44,16 +44,20 @@ The window reopens where you left it: the same section, the same chat, the searc
 
 ### Three-key shortcuts and a macro pad
 
-Three actions run the window with one hand: **Previous chat** (Ctrl+Shift+←), **Talk** (Ctrl+Shift+D) and **Next chat** (Ctrl+Shift+→). A three-key macro pad can send them. Change the keys in Settings → Shortcuts.
+A three-button macro pad runs the window with one hand. **Settings → Shortcuts** shows the pad's three buttons first, then what every press of them does.
 
-- **Previous chat / Next chat:** each tap moves one chat at once, so quick taps scroll the list.
-- **Talk:** hold to speak. The words show dimmed in the box as you talk, and the final text lands unsent when you let go. With Whisper only a hold listens; a quick tap does nothing. With system dictation, tap Talk to start and tap it again to stop (macOS takes no sound while a key is held). Double-tap it to send.
-- **Two keys together:** Talk + Previous chat = Clear prompt (empties the box). Talk + Next chat = Esc (with dictation, it throws away what you just said). Previous chat + Next chat = Refresh: the window reloads, as ⌘R does. A recording in progress is thrown away, and text in the box is not kept.
-- **All three keys together** opens the **New chat** picker. It lists **No agent** on each model, then each agent with the model it runs on. The highlight starts on the model or agent picked above the chat list. Previous chat and Next chat move the highlight; double-tap Talk (or press Enter, or click a row) to start the chat; press Talk + Previous chat (or Esc) to cancel. The **+ New chat** button still starts a chat at once.
-- **All three twice** = close the open chat. To confirm, double-tap Talk or press Enter; to keep the chat, press Talk + Previous chat, Talk + Next chat, or Esc.
-- Settings → Shortcuts can give Previous chat and Next chat a double-tap too. A key with a double-tap waits a moment before its single press acts; **None** (the default for both) acts at once.
-- Every other action can have a key of its own too: **Close the chat**, **Clear the box**, **Esc**, **Reload HomeADE**, **Send** and **New chat**. They start with no key. Click the row, then press the keys you want. One press acts at once; the key combinations above still work.
-- **Two keys as one shortcut:** any row except Talk can take two keys pressed together, for example two macro buttons that each send their own key. Click the row, then press both. The row shows them as `⌃⌥1 & ⌃⌥2`. Either key alone keeps doing what it did before.
+- **Pad keys:** the key each button sends. The defaults are **Left = F22**, **Center = Control twice** and **Right = F24**. To change one, click it, then press that button on the pad. F22, F23 and F24 always work as Left, Center and Right too.
+- **Control twice** is the dictation key on the iPhone and the Mac, so a center button that sends it still starts dictation in other apps. In HomeADE, one Control-Control click counts as one press of the center button. On a Mac with system dictation, macOS turns dictation on and off itself, and HomeADE leaves it alone.
+- **What each press does:** each press made from the three buttons has its own action: Left, Center and Right, each of them twice, Center + Left, Center + Right, Left + Right, and all three. The defaults:
+  - **Left / Right:** previous / next chat. Each tap moves one chat at once.
+  - **Center:** mic on or off. With Whisper, a press starts a recording and the next press stops it; a Center key that can be held (F23) also holds to talk.
+  - **Center twice:** send.
+  - **Center + Left / Center + Right:** scroll up / down, one step per press, and it keeps going while a button is held.
+  - **Left + Right:** reload HomeADE. A recording in progress is thrown away, and text in the box is not kept.
+  - **All three:** the **New chat** picker. It lists **No agent** on each model, then each agent with its model. Left and Right move the highlight; press Center twice (or Enter, or click a row) to start; Center + Left (or Esc) cancels.
+- **All three twice** closes the open chat. To confirm, press Center twice or Enter; to keep it, press Center + Left, Center + Right or Esc.
+- A key with something on **twice** waits a moment before its single press acts; **None** acts at once.
+- **More: other keyboard shortcuts** gives actions keys of their own on any keyboard: **Close the chat**, **Clear the box**, **Esc**, **Reload HomeADE**, **Send**, **New chat**, **Scroll up** and **Scroll down**. A row takes up to three keys pressed together, or Control twice. A key set on one row comes off the row that had it.
 
 ### Whisper or system dictation
 
