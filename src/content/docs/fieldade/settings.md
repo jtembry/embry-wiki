@@ -45,11 +45,22 @@ Which model does each small job (naming chats, planning triage, drafting replies
 
 **Roles · night swarm** at the bottom of a machine's model list shows which model the overnight router would give each role right now (planner, coder, reviewer, writer, tester, finder) and why, then the record so far: tasks, merged, reverted, win rate, median time, and tokens and an estimated cost per merged task. Until the swarm has run, the picks come from the starting table.
 
-## Auto-kaizen
+## Kaizen
 
-Shown only on the Mac that builds FieldADE. **Auto-kaizen** on: the night swarm works all day, not only at night. It finds one small fix, builds and reviews it on its own branch, and lists it on Ready for Release. It then waits until you release or discard that build before it starts the next. There is no daily limit. Nothing ships until you release it.
+Shown only on the Mac that builds FieldADE. With **Kaizen** on, the Mac looks for small fixes all day. It builds and reviews each one on its own branch and lists it on Ready for Release, at the bottom of Today. Nothing ships until you release it.
 
-**Night-swarm mode** works from midnight to 6:00 only: several fixes at once, up to 12 a night, without waiting for you. It stops after it has used a quarter of the week's Claude allowance, or when the 5-hour window runs out. Turn Auto-kaizen off and the night run keeps the same rules.
+**Builds at once** (1 to 6) sets how many fixes it works on together. A build waiting for you to release or discard it holds one of those places. When every place is held, Kaizen waits for you.
+
+At the bottom of Today, under Ready for Release, the **Kaizen** block shows what it is doing:
+
+- how many runners are working, out of how many you allow;
+- each ticket it is working on, with its step (coding, reviewing, fixing, running checks, merging), the model, how long it has run and which project it is in;
+- when it is reading the boards and Ingest for new tickets;
+- when it found nothing, the time it will look again;
+- today's tally: tried, built, not kept, released, discarded;
+- when the last run ended and why.
+
+While Kaizen works, the block updates every 30 seconds. Its worker chats stay out of your chat list.
 
 ## Look
 
