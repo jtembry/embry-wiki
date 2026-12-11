@@ -33,6 +33,7 @@ When a chat's work has landed and is waiting for a release, a line above the mes
 - **Swipe left or right** on the chat to turn the page to the next or previous chat.
 - Replies are one bubble each, with headings, lists, tables and code blocks. Code blocks have **COPY** and **TERMINAL**, which opens a shell in the chat's folder with the code pasted and waits for Return.
 - A picture the agent shows appears above its text; long-press to copy, share or save.
+- **Videos.** When a reply links to a YouTube, Vimeo or Internet Archive video, or to a video file on the web (MP4, MOV, M3U8, WebM), a player card appears under the text. Tap it to play in the chat; the player's own button goes full screen. Long-press for **Open link**, **Copy link** or **Stop**. Up to three per reply. Netflix, Max, Disney+, Prime Video and other paid services can't play here; their copy protection allows only their own apps, so those stay ordinary links. HomeADE shows the same cards; there the video plays in a small player in the corner of the window, with **⤢** to make it bigger and **✕** to close it.
 - **+** in the input row attaches photos, videos or files. Files upload first and the agent reads them from disk.
 - The **mic** is dictation: words land in the box, nothing sends until you tap Send.
 - **Send** plays a short swish as your message goes out (HomeADE too). You hear it at the same volume as speech, including in speak mode and when the ringer is muted. A voice call leaves it quiet.
