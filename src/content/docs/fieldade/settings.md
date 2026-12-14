@@ -31,6 +31,17 @@ Every paired machine, with its live route ("Relay · end-to-end" or "Direct · a
 - **Summary only**: each reply shows only its *Summary* and *Left* lines; tap **Show more** for the rest. A reply without those lines shows in full. It changes what you see, not what the agent writes. Set on each device.
 - **Kept loaded** (HomeADE only): how many chats stay mounted behind the open one.
 
+## Sage
+
+Sage has its own group in Settings, between Chats and Voice and keys. It shows only when a paired machine runs Sage.
+
+- **Chat model**: the Claude model that answers in the Sage tab. Automatic is Haiku. A new pick applies from the next message.
+- **Call model**: the Grok Voice model used when you tap **Call** in the Sage chat. Automatic is the latest Grok Voice.
+- **Call voice**: the voice Sage uses on a call: Eve, Ara, Rex, Sal or Leo. Automatic is Eve.
+- **Speaks and voice**: Sage's own read-aloud switch, Apple or ElevenLabs voice, speed, tone and quality. These are separate from Auto-speak for chats.
+
+The three models are saved on the machine that runs Sage, so the phone and HomeADE show the same choices. The speaking settings are kept separately on each device. Sage no longer appears in the **Models** list.
+
 ## Follow-ups
 
 **Also add to Apple Reminders** mirrors every pending check into a FieldADE list. See [Follow-ups](/embry-wiki/concepts/follow-ups/).

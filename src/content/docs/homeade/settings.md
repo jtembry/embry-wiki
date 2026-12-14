@@ -31,6 +31,17 @@ Which of Claude, Codex and Grok are installed, with their models, or the install
 
 Other HomeADE machines paired as **peers**: show one in this window, remove it, or add one by pasting its pairing link or an address on the LAN or Tailscale with its token. One machine shows at a time; the sidebar's **on \<name\>** menu switches.
 
+## Sage
+
+Sage has its own group in Settings, between Chats and Voice and keys. It shows only when a paired machine runs Sage.
+
+- **Chat model**: the Claude model that answers in the Sage tab. Automatic is Haiku. A new pick applies from the next message.
+- **Call model**: the Grok Voice model used when you tap **Call** in the Sage chat. Automatic is the latest Grok Voice.
+- **Call voice**: the voice Sage uses on a call: Eve, Ara, Rex, Sal or Leo. Automatic is Eve.
+- **Speaks and voice**: Sage's own read-aloud switch, Apple or ElevenLabs voice, speed, tone and quality. These are separate from Auto-speak for chats.
+
+The three models are saved on the machine that runs Sage, so the phone and HomeADE show the same choices. The speaking settings are kept separately on each device. Sage no longer appears in the **Models** list.
+
 ## Models for tasks
 
 Which model does each small job on this machine: naming chats first. Automatic uses a small model matched to the chat's agent.
