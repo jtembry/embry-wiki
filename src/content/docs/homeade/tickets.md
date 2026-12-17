@@ -47,6 +47,25 @@ Open the **Project** filter and choose **Choose boards…**. Turn on the boards 
 
 Tap **Swim lanes** and turn on the board columns you want to see: Ready for Grooming, Ready for Dev, In Progress, Ready for Testing, Testing, PO Sign Off, Merge to Stable, ART and Pending Release. You can type a column name the list lacks. With none on, the queue shows Ready for Grooming, Ready for Dev and In Progress. Each lane is a board column, and FieldADE asks Jira for the statuses that column holds; for example, PO Sign Off shows tickets in BU Approval. The list is grouped by lane, not by status.
 
+## Kaizen for Jira
+
+On a machine with Jira, the Kaizen screen has a **Jira · machine name** block. Turn on **Work Jira tickets** and Kaizen picks your Ready for Dev tickets, highest priority first, and works each one in its own chat, one step at a time. It stops at a pull request. A person reviews and merges it.
+
+Which command runs at each step is up to you. Write it in `kaizen-jira.md`, in the machine's data folder, one line per event:
+
+```
+- picked: /your-build-command {key}
+- picked-bug: /your-bug-command {key}
+- done-no-pr: /your-check-command {key}
+- pr-opened: /your-review-command {pr}
+- pr-changes: /your-build-command {key} address the review on {pr}
+- pr-merged: none
+```
+
+`none` means the step needs nothing from Kaizen. If an event has no line, Kaizen stops on that ticket and marks it **Needs you**. After each step Kaizen checks that the command really ran; if it did not, the ticket also says **Needs you**, with what it expected. Tap **Resume** once you have looked, or **Drop** to leave the ticket alone.
+
+**Tickets at once** sets how many it builds together. It starts at most six tickets a day, waits while two pull requests are waiting on review, and pauses after three tickets in a row need you.
+
 ## Related
 
 - [Agents in HomeADE](/embry-wiki/homeade/agents/)
