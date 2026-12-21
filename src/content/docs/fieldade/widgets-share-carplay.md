@@ -1,5 +1,5 @@
 ---
-title: Widgets, share sheet, CarPlay
+title: Widgets, share sheet, Action button, CarPlay
 description: Home-screen widgets for every section, sharing into Ingest from any app, and the voice-only CarPlay call.
 ---
 
@@ -10,6 +10,10 @@ On iOS 26 or later, FieldADE offers a small, medium and large widget for the cha
 ## Share sheet
 
 Share from any app and pick **FieldADE**. It takes up to 20 photos, videos or files, one web link, or text. Each goes to the machine that feeds your Today screen and lands in Ingest as a note with the file embedded. The card says Saved and closes. If the machine is away or the connection is down, the item waits on the phone and goes out the next time you open FieldADE.
+
+## Action button: talk to Sage
+
+Set it up under Settings → Action Button → Shortcut → FieldADE → **Talk to Sage**. Press and hold the button: FieldADE opens on Sage with the microphone already on. Say your message and let go. When you stop talking, the message goes to Sage with no tap. If nothing was heard, nothing is sent. The bar above the box has **Send** to send at once and **Cancel** to throw the recording away.
 
 ## CarPlay
 
