@@ -19,6 +19,7 @@ Open FieldADE and you are on **Today**. A glass pill at the bottom holds five se
 - **Follow-ups due**: checks whose chat was closed when their time came. Nothing was sent. **Run** reopens the conversation and sends it; **Dismiss** drops it. HomeADE shows the same block at the top of Today.
 - **Follow-ups**: every check an agent has scheduled, across machines. Tap one to open its chat.
 - **Gone quiet**: projects whose last chat or filed session is two weeks old or more. Tap one to open a chat on it.
+- **Session audit**: what the auditor found the last time it checked your chats against their board cards. It runs every six hours on its own; **Run now** runs it at once. A **Fixed** line is a card it moved or a chat dot it corrected, with the proof under it (the release that shipped the work, or the change still waiting to be released). A card goes to Done only when a release shipped it; work that is finished but not released goes to Pending Release. A **Check** line is something the proof did not settle, with the reason, for you to decide. Tap a line to read its card. HomeADE shows the same block on Today.
 - **N drafts in Outbox**: shown when drafts are waiting. One tap opens the Outbox.
 - A banner points at Settings when the machine that feeds Today has no vault or no mail set up.
 
